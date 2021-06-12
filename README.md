@@ -1,2 +1,2 @@
-# InformationWebsite
+# InformationalWebsite
 An informational NGO website
