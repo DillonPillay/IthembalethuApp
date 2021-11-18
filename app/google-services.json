@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "781817709632",
+    "firebase_url": "https://ithembalethu-3fca0-default-rtdb.firebaseio.com",
+    "project_id": "ithembalethu-3fca0",
+    "storage_bucket": "ithembalethu-3fca0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781817709632:android:8c009b8be08b4880840ba5",
+        "android_client_info": {
+          "package_name": "com.example.ithembalethu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "781817709632-dp1i63flp4qj5hdoreh5ho8gd8c847bg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBECMRDO_rj3T2bf3EVp4DczWKyHWoy_n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "781817709632-dp1i63flp4qj5hdoreh5ho8gd8c847bg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
